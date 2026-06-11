@@ -1,0 +1,3 @@
+interface:
+  display_name: "ARM C++ Optimizer"
+  short_description: "Diagnose ARM perf results and optimize C++ hot paths."
