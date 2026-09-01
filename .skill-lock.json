@@ -63,6 +63,1284 @@
       "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
       "installedAt": "2026-05-13T13:22:04.507Z",
       "updatedAt": "2026-05-13T13:22:04.507Z"
+    },
+    "abi-and-calling-conventions": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/computer-architecture/abi-and-calling-conventions/SKILL.md",
+      "skillFolderHash": "dd743a6a55195894d319c7f83f22af1b29ad77bb",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "adc-dac-baremetal": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/adc-dac-baremetal/SKILL.md",
+      "skillFolderHash": "1bc23dc28a67625972a43a87170830934e720289",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "af-xdp": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/async-io/af-xdp/SKILL.md",
+      "skillFolderHash": "ebddcb5c84aa4992fa6ebe0c181ea55de1d8525a",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "apple-silicon": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/platform/apple-silicon/SKILL.md",
+      "skillFolderHash": "cd7a67020b50b6be12c1bbda4705e713f7f2dd88",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "arm-sve": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/platform/arm-sve/SKILL.md",
+      "skillFolderHash": "168e1f37c8b81f55764f1aa2d69e650acdd453ae",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "assembly-arm": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/low-level-programming/assembly-arm/SKILL.md",
+      "skillFolderHash": "d4f5d425e1ea99742f37010e15a958232428e956",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "assembly-riscv": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/low-level-programming/assembly-riscv/SKILL.md",
+      "skillFolderHash": "60fee4645c8234b0f908376ef95fd19f6344d299",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "assembly-x86": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/low-level-programming/assembly-x86/SKILL.md",
+      "skillFolderHash": "f4a2278c4bd1ea4dd29f5eabc0a0a00a23c41b5d",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "baremetal-startup": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/baremetal-startup/SKILL.md",
+      "skillFolderHash": "4fc6290dcad3e2cc0746fa7b8e5cce417d156c73",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "bazel": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/build-systems/bazel/SKILL.md",
+      "skillFolderHash": "0314b8647e34de7b2ea725740d398e6819054748",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "binary-hardening": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/runtimes/binary-hardening/SKILL.md",
+      "skillFolderHash": "d2ab989c364fd230dd44b6cbc14daa9825f6cf0d",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "binutils": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/binaries/binutils/SKILL.md",
+      "skillFolderHash": "4a7f2f4ac72ae10b223cd4694a3d69c956fc639a",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "bootloaders-embedded": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/bootloaders-embedded/SKILL.md",
+      "skillFolderHash": "2c3aeeca885fc790a7ca73fc1057f7abeaa9ae7d",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "branch-prediction-and-speculation": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/computer-architecture/branch-prediction-and-speculation/SKILL.md",
+      "skillFolderHash": "3ba42e1b5a93803ad29071790f3ae642b002829e",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "build-acceleration": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/build-systems/build-acceleration/SKILL.md",
+      "skillFolderHash": "d76013b3f5b97268ac6f26a26fc6f00a4652ce17",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "bus-drivers-i2c-spi": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel-dev/bus-drivers-i2c-spi/SKILL.md",
+      "skillFolderHash": "36de8dd806ee57d935a7e1675f44ac642cf6aff6",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "carbon-lang": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/languages/carbon-lang/SKILL.md",
+      "skillFolderHash": "11a568de00d32d68bc53b8eafa6417154ca5f11b",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cargo-workflows": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/cargo-workflows/SKILL.md",
+      "skillFolderHash": "e29bde0350d70dc1417cf2a7962f7d071e1e2bb9",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "clang": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compilers/clang/SKILL.md",
+      "skillFolderHash": "14c19ffa04ac172cc5bc47c5524bf10b5f82edfb",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cmake": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/build-systems/cmake/SKILL.md",
+      "skillFolderHash": "09413f772d11b015963a25370ed6ed8f4c79889a",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "code-generation-and-backends": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compiler-internals/code-generation-and-backends/SKILL.md",
+      "skillFolderHash": "32144f1beda832e8303e9e0a7433416e610c4f0c",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "compiler-frontend": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compiler-internals/compiler-frontend/SKILL.md",
+      "skillFolderHash": "070d4b5b2a7621101aa08aca8b950c98f4c7033d",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "compiler-optimizations-deep": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compiler-internals/compiler-optimizations-deep/SKILL.md",
+      "skillFolderHash": "16ee4bae00f8a6e911a84f8d0b957d9cba9d4351",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "conan-vcpkg": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/build-systems/conan-vcpkg/SKILL.md",
+      "skillFolderHash": "474d4a569cf9bed82f2658da43339cd97ae8eac5",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "concurrency-debugging": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/debuggers/concurrency-debugging/SKILL.md",
+      "skillFolderHash": "64bc7dee2a07677221dd711a1bfafc44306489a0",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "containers-internals": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/virtualization/containers-internals/SKILL.md",
+      "skillFolderHash": "e6283c241c9870e290d6ddc2027cf468200c1228",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "core-dumps": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/debuggers/core-dumps/SKILL.md",
+      "skillFolderHash": "3ac4642685ed9d597ab3954ea504658fb3348885",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cpp-coroutines": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/low-level-programming/cpp-coroutines/SKILL.md",
+      "skillFolderHash": "a017a69d3e46b85642e3668789669eb8d66c3e08",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cpp-modules": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compilers/cpp-modules/SKILL.md",
+      "skillFolderHash": "10b18affb4ded3e0d331b8e3b6bedb358cd09211",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cpp-templates": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compilers/cpp-templates/SKILL.md",
+      "skillFolderHash": "33d35366d03528d6670309cd8109bd9a555533c4",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cpu-cache-opt": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/low-level-programming/cpu-cache-opt/SKILL.md",
+      "skillFolderHash": "ef8d0d82eb62c47411492bc67ff622bdc7e6066c",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cpu-pipelines-and-hazards": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/computer-architecture/cpu-pipelines-and-hazards/SKILL.md",
+      "skillFolderHash": "ce8b6511108dfd9676e691dd8475600b1b2ab887",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cross-gcc": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compilers/cross-gcc/SKILL.md",
+      "skillFolderHash": "8f5b83d3ce98d6a37b3e4e6448eb54a0a5392bcd",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cuda": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/gpu/cuda/SKILL.md",
+      "skillFolderHash": "7bd65b5264797952ed255aad5e7286b38f8dce71",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cuda-debugging": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/gpu/cuda-debugging/SKILL.md",
+      "skillFolderHash": "9a868fbe565b36aa488b5322a3e4751f69acc5b8",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "cuda-profiling": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/gpu/cuda-profiling/SKILL.md",
+      "skillFolderHash": "74e59198ec760a58e3466bcbc4b24eaa6358118f",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "custom-allocators": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/allocators/custom-allocators/SKILL.md",
+      "skillFolderHash": "3f19af86409b3ab919571cf7cfdbd888e600cd14",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "datasheet-and-refmanual-reading": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/datasheet-and-refmanual-reading/SKILL.md",
+      "skillFolderHash": "a2b166cfd7cff992073266fc692029d6b26c8eb1",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "debug-optimized-builds": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/debuggers/debug-optimized-builds/SKILL.md",
+      "skillFolderHash": "0592d8728888cb7e0873a9cbf40b1e4b6831a087",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "device-drivers": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel/device-drivers/SKILL.md",
+      "skillFolderHash": "c92e92da74a46bd770c2b8fde543cd47c6e0fdb7",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "device-tree": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel-dev/device-tree/SKILL.md",
+      "skillFolderHash": "acbaf11506a67fe350e4607f48b72f9484ba99de",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "dma-baremetal": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/dma-baremetal/SKILL.md",
+      "skillFolderHash": "2dc2788b0ecdea1f13b16975accd1281e7e72ce2",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "dpdk": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/async-io/dpdk/SKILL.md",
+      "skillFolderHash": "3efa988fe22dda698fbc97d1106991ed8ffa4921",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "dwarf-debug-format": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/debuggers/dwarf-debug-format/SKILL.md",
+      "skillFolderHash": "0803371545060893a0acfa3c90b1b285247c1537",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "dynamic-linking": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/binaries/dynamic-linking/SKILL.md",
+      "skillFolderHash": "e74ef5670ee559aa56468178b552781988a6835f",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "ebpf": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/observability/ebpf/SKILL.md",
+      "skillFolderHash": "a40d908c0ea8c761f1310fa306f994ed1dd06b8b",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "ebpf-rust": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/observability/ebpf-rust/SKILL.md",
+      "skillFolderHash": "af1b583b3455a744af48d334b8ebf1e5ae75c390",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "elf-inspection": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/binaries/elf-inspection/SKILL.md",
+      "skillFolderHash": "ac5ecc7cde4497b5c9ac143d0565d76f504e6de5",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "embedded-rust": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/embedded/embedded-rust/SKILL.md",
+      "skillFolderHash": "223fc118f53ee519a149043f877cebcfd685b658",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "flamegraphs": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/profilers/flamegraphs/SKILL.md",
+      "skillFolderHash": "730ab9afabb27b19127a3cb80e7ebf8094989478",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "freertos": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/embedded/freertos/SKILL.md",
+      "skillFolderHash": "639aadfcde17e8058f5c1cea8c89c8422538fea7",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "fuzzing": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/runtimes/fuzzing/SKILL.md",
+      "skillFolderHash": "17a9551790099eb4af9beaf4654d70a2ab95b8a7",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "gcc": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compilers/gcc/SKILL.md",
+      "skillFolderHash": "4643206c908fe68537f4276461583e6142443ffc",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "gdb": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/debuggers/gdb/SKILL.md",
+      "skillFolderHash": "22b6b2c248a97ef1efb3922242bda878ce8cae05",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "gpio-baremetal": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/gpio-baremetal/SKILL.md",
+      "skillFolderHash": "d7fd5b4778aec843eb58d9909ea2468d30464227",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "gpu-memory-model": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/gpu/gpu-memory-model/SKILL.md",
+      "skillFolderHash": "9e9519849b99aeb753c225efd5d2b0e47b80dfe9",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "hardware-counters": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/profilers/hardware-counters/SKILL.md",
+      "skillFolderHash": "dfb09c2ed2593ac7c2d8d98ed313fd72454b03aa",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "hare-lang": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/languages/hare-lang/SKILL.md",
+      "skillFolderHash": "6899ae8d3d3292c90c177fa56c109475b82ff56b",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "heaptrack": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/profilers/heaptrack/SKILL.md",
+      "skillFolderHash": "b62ca6f9af468c331d0e863298f9e33729504602",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "hip-rocm": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/gpu/hip-rocm/SKILL.md",
+      "skillFolderHash": "a73bf60cc203594c4be5fdd1cdf3fe630cf41a12",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "hypervisor-internals": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/virtualization/hypervisor-internals/SKILL.md",
+      "skillFolderHash": "c9d6fff5810ddda1ac7307be2370f27569c9400b",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "include-what-you-use": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/build-systems/include-what-you-use/SKILL.md",
+      "skillFolderHash": "2a9cd12da73a83586803ec674725e7259662b2c8",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "intel-vtune-amd-uprof": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/profilers/intel-vtune-amd-uprof/SKILL.md",
+      "skillFolderHash": "aa71d4dc2f4377329c81f32f25608c0da45fa8ca",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "interpreters": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/low-level-programming/interpreters/SKILL.md",
+      "skillFolderHash": "6db5aed951702951cdce1efdab519b7018f67b26",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "interrupts-and-exceptions-baremetal": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/interrupts-and-exceptions-baremetal/SKILL.md",
+      "skillFolderHash": "7ba16d1f7409f757700c6a495d41986022a07980",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "io-uring": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/async-io/io-uring/SKILL.md",
+      "skillFolderHash": "bf484c55c67612ffd18f4dc97c291593cbe5fc61",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "jit-compilation": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compiler-internals/jit-compilation/SKILL.md",
+      "skillFolderHash": "1dad026c720b32bcb9aa44eb04e40506c17cca8c",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "kernel-concurrency": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel-dev/kernel-concurrency/SKILL.md",
+      "skillFolderHash": "dcb13512e9851cd099a6516cb34913f429074794",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "kernel-debugging": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel/kernel-debugging/SKILL.md",
+      "skillFolderHash": "f88df2418990a8c4ea64ad7c75e40591993a3633",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "kernel-debugging-advanced": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel-dev/kernel-debugging-advanced/SKILL.md",
+      "skillFolderHash": "d342445a2c159ee8082471e3a57abc49cc4aa317",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "kernel-internals": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel/kernel-internals/SKILL.md",
+      "skillFolderHash": "ecde139a8461291693d4da7f574e47f1dc768879",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "kernel-memory-management": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel-dev/kernel-memory-management/SKILL.md",
+      "skillFolderHash": "3c93434ea6713b476f038f802899707fd9dbac1f",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "kernel-security": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/security/kernel-security/SKILL.md",
+      "skillFolderHash": "5d7f5049ff55ec456b8f9cdd4d3f5a22f5cf25a4",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "kernel-testing": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel/kernel-testing/SKILL.md",
+      "skillFolderHash": "db94555e858ca0184db798550b08c56c5d275037",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "linker-scripts": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/embedded/linker-scripts/SKILL.md",
+      "skillFolderHash": "0ec7d7d86e9253ce2a788c32b38f345ee09d8f33",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "linkers-lto": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/binaries/linkers-lto/SKILL.md",
+      "skillFolderHash": "bf160f4c26278e269aa2e5a76b50a5cf2f73db49",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "linux-kernel-architecture": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel-dev/linux-kernel-architecture/SKILL.md",
+      "skillFolderHash": "b169166a2e2141f3b1ecdb9dd767d6902b107bb3",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "linux-kernel-modules": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/low-level-programming/linux-kernel-modules/SKILL.md",
+      "skillFolderHash": "44bb672182eca01502b411dd58540ba3a89847f7",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "linux-perf": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/profilers/linux-perf/SKILL.md",
+      "skillFolderHash": "754e5e1d18d4b99a9afa4ae5ffd3aa6914ecfc1c",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "lldb": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/debuggers/lldb/SKILL.md",
+      "skillFolderHash": "60970b7e6811b532396b6b73fbd3b4535ec4265b",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "llvm": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compilers/llvm/SKILL.md",
+      "skillFolderHash": "0e7f13b3927a890fa247fcfc410cd9a93c2ffda3",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "llvm-ir-and-passes": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compiler-internals/llvm-ir-and-passes/SKILL.md",
+      "skillFolderHash": "f86a28813315871edf0081a62f099493deaae30f",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "llvm-passes": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compiler-internals/llvm-passes/SKILL.md",
+      "skillFolderHash": "7ee37adc0b761616527a33668aeb692b8a4e5737",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "low-power-embedded": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/low-power-embedded/SKILL.md",
+      "skillFolderHash": "08de92cacd3a9bf0b1407d80622c41d92e0c4a70",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "make": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/build-systems/make/SKILL.md",
+      "skillFolderHash": "1dc05cf5d1a8904a4f912884926e2a9b518d9ac2",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "memory-hierarchy-and-caches": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/computer-architecture/memory-hierarchy-and-caches/SKILL.md",
+      "skillFolderHash": "0cba942b4def54d13888d4ac9bbeee5fae6b6b9f",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "memory-model": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/low-level-programming/memory-model/SKILL.md",
+      "skillFolderHash": "777a00416ad2231c4e36d11c8f0bc191898e73bc",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "meson": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/build-systems/meson/SKILL.md",
+      "skillFolderHash": "db6a9450d536431fc728a3c25bb9fefa3ca8f04f",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "mlir": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compiler-internals/mlir/SKILL.md",
+      "skillFolderHash": "891439b2ce3cc0e7538519ed6c9c5aec6a903de9",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "mmio-and-bit-manipulation": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/mmio-and-bit-manipulation/SKILL.md",
+      "skillFolderHash": "57f1dcea43558c41a69671b26cd0e5268bfad357",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "mpi": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/hpc/mpi/SKILL.md",
+      "skillFolderHash": "453b4f5aa9bd5e12f99ab70f55653248bbda8cfb",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "msvc-cl": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compilers/msvc-cl/SKILL.md",
+      "skillFolderHash": "29fe5d64977ca51d792cf3a8b1e9c8f5d1bf4a5a",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "ninja": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/build-systems/ninja/SKILL.md",
+      "skillFolderHash": "2a434794cbb70e1524d676c4edccbd33a7a64391",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "numa-programming": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/allocators/numa-programming/SKILL.md",
+      "skillFolderHash": "fe9a55dd3d6653ae195a76008bb5503bc21db6ab",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "openmp": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/hpc/openmp/SKILL.md",
+      "skillFolderHash": "3e9412f010be20231cc1878c526d79b87a7b2fcc",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "openocd-jtag": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/embedded/openocd-jtag/SKILL.md",
+      "skillFolderHash": "4131cd65100193a762946f6b2b58ca4dd04df93b",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "os-dev-scratch": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel/os-dev-scratch/SKILL.md",
+      "skillFolderHash": "01342207f2db4c666dfd6547eb7dc8fbc82c7da0",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "peripherals-from-datasheet": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/peripherals-from-datasheet/SKILL.md",
+      "skillFolderHash": "61c4c41f3ae0f34a84a9c677c45837eebbd3d727",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "pgo": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/compilers/pgo/SKILL.md",
+      "skillFolderHash": "609ead89d900775d07bd5a5ece47b3b46dc5cc5a",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "platform-device-model": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel-dev/platform-device-model/SKILL.md",
+      "skillFolderHash": "c83a1927068e2cfd14227ee0cbb8a7de3f22b1ba",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "protocol-analysis": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/qemu/protocol-analysis/SKILL.md",
+      "skillFolderHash": "fbe091c374915861d5ecda96d78e2b3e7f7e66f6",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "qemu-embedded-simulation": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/qemu/qemu-embedded-simulation/SKILL.md",
+      "skillFolderHash": "fbaef4ffd953ab06ba03e0ccfc20c66f270ee535",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "qemu-for-kernel-development": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel-dev/qemu-for-kernel-development/SKILL.md",
+      "skillFolderHash": "0020e4fec27fe6217ad3be9e987a65809fcbd2ff",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "qemu-kvm": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/virtualization/qemu-kvm/SKILL.md",
+      "skillFolderHash": "304940357264f9d6210f3abc92d908b4bc3ab99f",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rdma-verbs": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/hpc/rdma-verbs/SKILL.md",
+      "skillFolderHash": "f077c632b688dcea022a36772eb0482f8254170b",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "resource-optimization-lowend": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/qemu/resource-optimization-lowend/SKILL.md",
+      "skillFolderHash": "3125b6fb1e9fe35e008a679c3ab443f383143bcd",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "reverse-engineering": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/security/reverse-engineering/SKILL.md",
+      "skillFolderHash": "1d84f4d6ad96627651dddbeea91fb79adccc9caa",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "riscv-privileged": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/platform/riscv-privileged/SKILL.md",
+      "skillFolderHash": "e5222a7cf1d3a13e9c59fb3bca4a166ee6a38117",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-async-internals": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-async-internals/SKILL.md",
+      "skillFolderHash": "9e7636ab14e075f4640b6ea85263e71953020691",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-build-times": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-build-times/SKILL.md",
+      "skillFolderHash": "6d00c8a491d3357b1524eff343b2e3911f4d1d75",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-cross": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-cross/SKILL.md",
+      "skillFolderHash": "a4aed9583426a5ffb6406e38adb428afc7b5b3b6",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-debugging": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-debugging/SKILL.md",
+      "skillFolderHash": "51ad81542c23edccf10be68f3a7981ab3a03f004",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-ffi": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-ffi/SKILL.md",
+      "skillFolderHash": "469a3795e1a0d463671a2c0d54c09b3146a17f43",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-no-std": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-no-std/SKILL.md",
+      "skillFolderHash": "6bd2c6765e033b0c28e05f3726fdd3b92d9ce9e1",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-profiling": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-profiling/SKILL.md",
+      "skillFolderHash": "219ee9bd40774fb9ca125f01919c2daa72ad0a94",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-sanitizers-miri": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-sanitizers-miri/SKILL.md",
+      "skillFolderHash": "858b0f89becbcad32d7e50c2b123d337dc0e1a9a",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-security": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-security/SKILL.md",
+      "skillFolderHash": "ab68f292d1f1ec8ee646f393b825196d05a44f6f",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rust-unsafe": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rust-unsafe/SKILL.md",
+      "skillFolderHash": "ee034f2f02c732d1f43fe9590b39631a0618af97",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "rustc-basics": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/rust/rustc-basics/SKILL.md",
+      "skillFolderHash": "15ce51badd071ba258afd3112009d4789dac6202",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "sanitizers": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/runtimes/sanitizers/SKILL.md",
+      "skillFolderHash": "f122c3a2662ccb22368cc88fe6f639f75cbbe7b7",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "simd-intrinsics": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/low-level-programming/simd-intrinsics/SKILL.md",
+      "skillFolderHash": "6ddbaf7f895fb1c6bc9f8ebad1ec66f25dc08fa0",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "spi-i2c-baremetal": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/spi-i2c-baremetal/SKILL.md",
+      "skillFolderHash": "8046197e99f763f1c1dafb03653106baceab049d",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "static-analysis": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/build-systems/static-analysis/SKILL.md",
+      "skillFolderHash": "d1a59bf8771a7cdece033e254d9a86558a84cc36",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "stm32-baremetal": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/stm32-baremetal/SKILL.md",
+      "skillFolderHash": "bba317c0daabd5d5777da72e56d862e91098199d",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "strace-ltrace": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/profilers/strace-ltrace/SKILL.md",
+      "skillFolderHash": "4824f61b84b6b2b81fe6244732b54284eddfc82c",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "timers-pwm-baremetal": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/timers-pwm-baremetal/SKILL.md",
+      "skillFolderHash": "6b02d482908a05b1662d4e9b554e589152389cac",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "triton-lang": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/gpu/triton-lang/SKILL.md",
+      "skillFolderHash": "9d2f334f196aefa3cd7eb0a78f94c30607fa12f9",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "uart-serial-baremetal": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/baremetal/uart-serial-baremetal/SKILL.md",
+      "skillFolderHash": "2aa792187c5950bb005e9f693b7ea85b73aee6d0",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "valgrind": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/profilers/valgrind/SKILL.md",
+      "skillFolderHash": "1a7df4e671bb7680e438bc7124b321b8b2f20a4e",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "verilog-basics-for-lowlevel": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/qemu/verilog-basics-for-lowlevel/SKILL.md",
+      "skillFolderHash": "fdcc3022a6086d45bba5f8549cb8fc73cbe87eb7",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "virtual-memory-paging-and-tlb": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/computer-architecture/virtual-memory-paging-and-tlb/SKILL.md",
+      "skillFolderHash": "a8d1b640bb8a8f8ebd7f66e1d912d4a4abb46354",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "wasm-emscripten": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/runtimes/wasm-emscripten/SKILL.md",
+      "skillFolderHash": "5ffd18d25a2b10450be4a28e6771c1f4d9f86ef1",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "wasm-wasmtime": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/runtimes/wasm-wasmtime/SKILL.md",
+      "skillFolderHash": "7d59d405d0bca89c137a4913891fdd011ed480d9",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "writing-char-drivers": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/kernel-dev/writing-char-drivers/SKILL.md",
+      "skillFolderHash": "e5d52566c9c0b36424e7b04d19e42c834d0f1fc9",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "zephyr": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/embedded/zephyr/SKILL.md",
+      "skillFolderHash": "ba53fbc6325c8f1597cb59d35097a0a285fd29cd",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "zig-build-system": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/zig/zig-build-system/SKILL.md",
+      "skillFolderHash": "0ca1206f6700cffd7503f81b9333c1e0f9727a8e",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "zig-cinterop": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/zig/zig-cinterop/SKILL.md",
+      "skillFolderHash": "a4f84227c3f5546dd9d0de2afddb27941259c797",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "zig-compiler": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/zig/zig-compiler/SKILL.md",
+      "skillFolderHash": "70cee4d584c7a1df0be34accf07c6655e9a93bcb",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "zig-comptime": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/zig/zig-comptime/SKILL.md",
+      "skillFolderHash": "8ff4cd87c2da8857a484bcf05bd165da8ddb2ec7",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "zig-cross": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/zig/zig-cross/SKILL.md",
+      "skillFolderHash": "de5ce8bbe29090022d9dbc129bdf48a50f0e7edd",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "zig-debugging": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/zig/zig-debugging/SKILL.md",
+      "skillFolderHash": "6bbddc2b5bc6136c6ae88dd64822270747e01b80",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
+    },
+    "zig-testing": {
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mohitmishra786/low-level-dev-skills.git",
+      "skillPath": "skills/zig/zig-testing/SKILL.md",
+      "skillFolderHash": "4d672f946ce46321d7394060fbe42dc7b8445c08",
+      "installedAt": "2026-09-01T15:02:09.000Z",
+      "updatedAt": "2026-09-01T15:02:09.000Z"
     }
   },
   "dismissed": {
